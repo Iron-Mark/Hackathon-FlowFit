@@ -19,6 +19,7 @@
 | Format | `pwsh -NoProfile -File scripts/verify_dart_format.ps1` |
 | Run all tests | `flutter test` |
 | Run subset | `flutter test test/models/` |
+| Web Playwright smoke | `npm run web:smoke` (`node scripts/verify_web_app_smoke.mjs`) |
 
 See `README.md` and `.github/copilot-instructions.md` for full developer workflow details.
 
@@ -35,9 +36,11 @@ See `README.md` and `.github/copilot-instructions.md` for full developer workflo
 - Never put service-role, secret, or server-only Supabase keys in Flutter code
   or committed files.
 
-### Current status
+### Current status (refreshed 2026-11-23)
 
 - Flutter web, Android phone, and Wear OS build paths ship on `main`.
+- CI workflows in `.github/workflows/` cover `flutter-ci.yml`, `flutter-web-pages.yml`, `android-production-release.yml`, `supabase-keepalive.yml`, `site-health.yml`, `dependabot-automerge.yml`, and `prune-ci-smoke-artifacts.yml`.
+- November 2026 CI updates (`c257cce`, `5c8e602`, `387f038`, `17a05e4`) extended Supabase keep-alive to a real DB query across all 4 Supabase Cloud projects with a fork guard and VPS watchdog, restored applied keepalive migration history, and updated Ubuntu 26.04 browser smoke checks (`npm run web:smoke` via Playwright `1.65.1`).
 - Parent-supervise copy covers landing, welcome, signup, login, email
   verification, password reset, delete account, and store metadata. The
   `/age-gate` is self-attested only and is not verifiable parental consent.
