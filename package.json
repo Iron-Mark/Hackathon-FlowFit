@@ -1,5 +1,8 @@
 {
   "private": true,
+  "engines": {
+    "node": ">=26"
+  },
   "type": "module",
   "scripts": {
     "web:smoke": "node scripts/verify_web_app_smoke.mjs"
