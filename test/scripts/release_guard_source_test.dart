@@ -8,7 +8,7 @@ void main() {
   const androidSetupAction =
       'android-actions/setup-android@40fd30fb8d7440372e1316f5d1809ec01dcd3699';
   const flutterAction =
-      'subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2';
+      'subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc';
   const checkoutAction =
       'actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803';
   const setupJavaAction =
