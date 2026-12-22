@@ -19,6 +19,10 @@ on:
 
 permissions: {}
 
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: true
+
 jobs:
   ping:
     name: Backup Supabase keep-alive (4 projects) & VPS watchdog
